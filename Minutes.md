@@ -23,6 +23,8 @@ The file name will determine its URL on the website, but otherwise any appropria
 
 ## Meeting minute frontmatter
 
+Every meeting minute requires frontmatter at the start of the file to determine much of its content and formatting. This is in YAML format and will typically look like this:
+
 ```
 ---
 layout: meeting
@@ -55,5 +57,27 @@ next-meeting: YYYY-MM-DD HH:MM
 close-meeting: YYYY-MM-DD HH:MM
 ---
 ```
+
+Note that rarely would this much data be necessary for a single meeting. Elements can be omitted where they are not applicable. The following rules apply:
+
+- All dates and times _must_ be the relevant date and time in UTC±0.
+- If the meeting is a Directors' meeting use `body: "Members"`.
+- If the meeting is a general meeting use `body: "Members"`.
+- The meeting is online use `location: "online via [platform]"`
+- If the meeting is offline use `location: "at [place]"`.
+- Use `directors:`, `secretary:` and `members:` to group the attendees appropriately. These can be omitted if there are no attendees that belong to the group (for example, no members attended).
+- Use `apologies:` to list people who gave advance notice that they could not attend. This will typically only be used where there is an expectation that the person would attend the meeting.
+- If quorum has been satisfied (that is, the number of attendees required for the meeting to be valid has been met) use `quorum: "satisfed"`. Omit it otherwise.
+- Use `chair: "Name of Chair"` to specify the name of the person appointed chair of the meeting.
+- If the ordinarily required notice of the meeting has been given use `notice: "given"`.
+- If the ordinarily required notice period has been dispensed with by agreement use `notice: "dispensed".
+- If the ordinarily required notice period has been dispensed with due to urgency use `notice: "urgent`.
+- List agenda items using `agenda:`. Each agenda item should match the headings in the minute content. For example, `- change of registered address` should match the heading `## Change of registered address`. This is not case-sensitive.
+- If the relevant body has set a date and time for the next meeting use `next-meeting: YYYY-MM-DD HH:MM`.
+- Specify the date and time the meeting was closed using `close-meeting: YYYY-MM-DD HH:MM`.
+
+## Meeting minute content
+
+
 
 ## Decision minute frontmatter
