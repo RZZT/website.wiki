@@ -5,6 +5,8 @@ Minutes come in two forms:
 - minutes of meetings; and
 - minutes of decisions without meetings.
 
+All minutes are listed by date at [rzzt.io/minutes/](https://rzzt.io/minutes/).
+
 ## Making a minute
 
 Minutes are made by creating a Markdown file in the `_minutes` directory:
@@ -21,9 +23,13 @@ Current practice is to use one of the following file name formats (or similar):
 
 The file name will determine its URL on the website, but otherwise any appropriate file name may be used.
 
-## Meeting minute frontmatter
+Each page will be located at:
 
-Every meeting minute requires frontmatter at the start of the file to determine much of its content and formatting. This is in YAML format and will typically look like this:
+- `rzzt.io/minutes/YYYY-MM-DD-file-name.html`.
+
+## Meeting minutes frontmatter
+
+The minutes of a meeting require _frontmatter_ at the start of the file to determine much of its content and formatting. This is in YAML format and will typically look like this:
 
 ```
 ---
@@ -78,7 +84,7 @@ Note that rarely would this much data be necessary for a single meeting. Element
 
 ## Meeting minute content
 
-Post content begins after the YAML frontmatter and is written using Markdown syntax. It is not necessary to include headings for introductory matters (agenda, attendance, quorum, appointment of chair, date and time of meeting, and so on). Each agenda item should have a separate heading that matches the agenda item. The below is an example of minutes for a Directors' meeting:
+Minute content begins after the YAML frontmatter and is written using Markdown syntax. It is not necessary to include headings for introductory matters (agenda, attendance, quorum, appointment of chair, date and time of meeting, and so on). Each agenda item should have a separate heading that matches the agenda item. The below is an example of minutes for a Directors' meeting:
 
 ```
 ---
@@ -104,7 +110,42 @@ close-meeting: 2018-01-01 12:30
 
 ## Bibendum porta ridiculus
 
+**The Directors decided** etiam porta sem malesuada magna mollis euismod.
+
+Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Aenean lacinia bibendum nulla sed consectetur.
+
 ## Sollicitudin fusce
+
+**The Directors decided** donec ullamcorper nulla non metus auctor fringilla.
+
+Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Maecenas faucibus mollis interdum. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ```
 
 ## Decision minute frontmatter
+
+Every minute of a decision requires _frontmatter_ at the start of the file to determine much of its content and formatting. This is in YAML format and will typically look like this:
+
+```
+---
+layout: decision
+body: "Name of Group"
+title: "Minute Title"
+date: YYYY-MM-DD HH:MM
+---
+```
+
+## Decision minute content
+
+Minute content begins after the YAML frontmatter and is written using Markdown syntax. It should be prefixed with 'To' followed by the content of the decision:
+
+
+```
+---
+layout: decision
+body: "Name of Group"
+title: "Minute Title"
+date: YYYY-MM-DD HH:MM
+---
+
+To adopt the duis mollis, est non commodo luctus.
+```
