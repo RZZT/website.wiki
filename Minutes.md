@@ -78,6 +78,33 @@ Note that rarely would this much data be necessary for a single meeting. Element
 
 ## Meeting minute content
 
+Post content begins after the YAML frontmatter and is written using Markdown syntax. It is not necessary to include headings for introductory matters (agenda, attendance, quorum, appointment of chair, date and time of meeting, and so on). Each agenda item should have a separate heading that matches the agenda item. The below is an example of minutes for a Directors' meeting:
 
+```
+---
+layout: meeting
+title: "Directors' meeting"
+date: 2018-01-01 12:00
+body: "Directors"
+location: "online via IRC"
+directors:
+- Ipsum Malesuada
+- Elit Ornare
+apologies:
+- Commodo Fusce
+quorum: "satisfied"
+chair: "Ipsum Malesuada"
+notice: "given"
+agenda:
+- Bibendum porta ridiculus
+- Sollicitudin fusce
+next-meeting: 2018-01-08 14:00
+close-meeting: 2018-01-01 12:30
+---
+
+## Bibendum porta ridiculus
+
+## Sollicitudin fusce
+```
 
 ## Decision minute frontmatter
