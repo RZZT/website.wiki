@@ -37,9 +37,9 @@ excerpt: "Sed posuere consectetur est at lobortis ..."
 
 Posts can be organised by category:
 
-- All posts are published at `rzzt.io/blog/` regardless of the category, but adding the `blog` category helps to differentiate blog posts from other posts.
-- All posts with the category `announcement` are published at `rzzt.io/announcements/`.
-- All posts with the category `media` (for press releases) are published at `rzzt.io/media/`.
+- All posts are published at (rzzt.io/blog/)(https://rzzt.io/blog/) regardless of the category, but adding the `blog` category helps to differentiate blog posts from other posts.
+- All posts with the category `announcement` are published at (rzzt.io/announcements/)(https://rzzt.io/announcements/).
+- All posts with the category `media` (for press releases) are published at (rzzt.io/media/)(https://rzzt.io/media/).
 
 The category `blog`, `announcement` or `media` should be placed _first_ on the list of categories:
 
