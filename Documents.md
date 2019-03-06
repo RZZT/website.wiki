@@ -31,7 +31,7 @@ title: "Document Title"
 ---
 ```
 
-## Post content
+## Document content
 
 Document content begins after the YAML frontmatter and is written using [Markdown syntax](https://en.wikipedia.org/wiki/Markdown):
 
