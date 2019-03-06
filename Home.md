@@ -9,3 +9,14 @@ By harnessing Jekyll's potential for processing other types of data, the website
 For example, the source files contain all the data necessary to perform the calculations required to produce the accounts. Jekyll actually adds and deducts all the figures to produce the balance sheets, income statements and ledgers, then publishes these.
 
 Such a powerful website requires documentation to increase the [bus factor](https://en.wikipedia.org/wiki/Bus_factor), and this is that documentation.
+
+## Contents
+
+1. [Pages](Pages)
+2. [Posts](Posts)
+3. [Timelines](Timelines)
+4. [Officer data](Officer data)
+5. [Positions vacant data](Positions vacant data)
+6. [Documents](Documents)
+7. [Minutes](Minutes)
+8. [Financial accounts](Financial accounts) 
