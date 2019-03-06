@@ -215,7 +215,7 @@ The period that the income statement covers can be set using `from: YYYY-MM-DD` 
 
 Ledgers are records that display the Company's lifetime transactions. There is a _general_ ledger, showing every transaction and the associated debits and credits, and a _subsidiary_ ledger for each account showing every credit and debit made to the account.
 
-The general ledger is produced automatically and can be viewed at [rzzt.io/accounts/general-ledger.html](https://rzzt.io/accounts/general-ledger.html). It compares the credits and debits of every transactions and determines if they are equal or not. If equal, they are marked as 'balanced'; if unequal, they are marked as 'unbalanced' and should be reviewed.
+The general ledger is produced automatically and can be viewed at [rzzt.io/accounts/ledgers/general-ledger.html](https://rzzt.io/accounts/general-ledger.html). It compares the credits and debits of every transactions and determines if they are equal or not. If equal, they are marked as 'balanced'; if unequal, they are marked as 'unbalanced' and should be reviewed.
 
 The subsidiary ledgers are also produced automatically, and can be accessed by clicking on the relevant account in the Summary of Accounts, a balance sheet or an income statement.
 
